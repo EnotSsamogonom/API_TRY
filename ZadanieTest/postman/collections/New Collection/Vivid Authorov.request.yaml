@@ -1,0 +1,5 @@
+$kind: http-request
+name: Vivid Authorov
+url: localhost:8081/api/authory
+method: GET
+order: 186

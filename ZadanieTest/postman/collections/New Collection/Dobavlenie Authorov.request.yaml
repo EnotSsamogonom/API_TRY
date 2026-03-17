@@ -1,0 +1,12 @@
+$kind: http-request
+name: Dobavlenie Authorov
+url: localhost:8081/api/dobavAutor
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"Name\": \"Пушкин А.С.\"\r
+
+    }"
+order: 2200142775059454

@@ -1,0 +1,16 @@
+$kind: http-request
+name: Dobavlenie Knigi
+url: localhost:8081/api/dobavBook
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nazvanie\": \"Какая-то книга.\",\r
+
+    \    \"about\": \"О чем-то\",\r
+
+    \    \"author_id\": 4\r
+
+    }"
+order: 4233460147518366

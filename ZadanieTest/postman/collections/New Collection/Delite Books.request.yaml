@@ -1,0 +1,8 @@
+$kind: http-request
+name: Delite Books
+url: localhost:8081/api/deliteBook
+method: POST
+body:
+  type: json
+  content: "{\r\n  \"user_id\": 6\r\n}\r\n"
+order: 4481243851597390

@@ -1,0 +1,8 @@
+$kind: http-request
+name: Vivod knigi by ID
+url: localhost:8081/api/knigi
+method: POST
+body:
+  type: json
+  content: "{\r\n  \"user_id\": 4\r\n}\r\n"
+order: 1000
